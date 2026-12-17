@@ -1,0 +1,2 @@
+dil=az
+font=Segoe UI
