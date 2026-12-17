@@ -1,6 +1,0 @@
-1|Əli|Məmmədov|050-123-45-67|ali@example.com|5AB1CD2|101|Standart|2026-12-14|2026-12-17|2|1|1|0|213.75|Yuxarı mərtəbə istəyir.|Aktiv|0|Nağd|0.00
-2|Nigar|Əliyeva|055-234-56-78|nigar@example.com|7XY2ZW3|104|Lüks|2026-12-16|2026-12-19|2|1|1|0|384.75||Aktiv|0|Nağd|0.00
-3|Rəşad|Hüseynov|051-345-67-89|rashad@example.com|3QR4ST5|106|Ailə|2026-12-17|2026-12-21|4|1|0|0|608.00|Uşaq çarpayısı lazımdır.|Gözləyir|0|Nağd|0.00
-4|Leyla|Quliyeva|070-456-78-90|leyla@example.com|9MN6KL8|110|Lüks|2026-12-15|2026-12-18|2|1|1|0|384.75|Hava limanından qarşılama.|Aktiv|0|Nağd|0.00
-5|Altay|Necefzade|070-827-79-16|anecefzade12@gmail.com|81VVQ91|105|Lüks|2026-12-17|2026-12-19|2|1|1|0|300.00||Aktiv|1|Nağd|0.00
-6|resul|kerimov|050-777-88-99|resulkerim@gmail.com|81VVQ91|107|Ailə|2026-12-17|2026-12-18|4|1|0|0|175.00||Aktiv|1|Nağd|0.00
